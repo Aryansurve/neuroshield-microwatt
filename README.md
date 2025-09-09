@@ -1,3 +1,26 @@
+
+# NeuroShield – Microwatt AI + PQC Accelerator
+Submission for **Microwatt Momentum Hackathon 2025**.
+
+## 🚀 Overview
+**NeuroShield** extends the open-source **Microwatt POWER CPU core** with:
+- **AI Accelerator** → Hardware block for matrix multiplication & inference.  
+- **Post-Quantum Cryptography (PQC) Accelerator** → Secure polynomial-based crypto engine for quantum-safe communication.  
+
+This creates a **secure, intelligent SoC** for the next generation of edge devices.
+
+---
+
+## 🎯 Goals
+- Integrate AI + PQC accelerators into Microwatt.  
+- Provide RTL testbenches and reproducible flow.  
+- Deliver open-source code + documentation + demo.  
+
+---
+
+
+
+
 # OpenFrame Overview
 
 The OpenFrame Project provides an empty harness chip that differs significantly from the Caravel and Caravan designs. Unlike Caravel and Caravan, which include integrated SoCs and additional features, OpenFrame offers only the essential padframe, providing users with a clean slate for their custom designs.
